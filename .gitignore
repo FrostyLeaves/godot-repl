@@ -1,0 +1,19 @@
+# Godot 4+ specific
+.godot/
+.import/
+
+# Build / export artifacts
+build/
+export_presets.cfg
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Commit message scratch
+.git/COMMIT_MSG.txt

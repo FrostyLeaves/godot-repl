@@ -1,0 +1,15 @@
+{
+  "name": "godot-repl",
+  "description": "Local JSONRPC REPL for Godot Engine — AI agents evaluate raw GDScript directly inside the running editor and runtime.",
+  "owner": {
+    "name": "FrostyLeaves",
+    "email": "voiddetonate@outlook.com"
+  },
+  "plugins": [
+    {
+      "name": "godot-repl",
+      "source": "./plugins/godot-repl",
+      "description": "Two skills: godot-bootstrap (find Godot binary, install the addon, launch the editor, verify the endpoint) and godot-repl (daily-use guide for the REPL surface)."
+    }
+  ]
+}

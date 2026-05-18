@@ -1,0 +1,20 @@
+{
+  "name": "godot-repl",
+  "interface": {
+    "displayName": "Godot REPL"
+  },
+  "plugins": [
+    {
+      "name": "godot-repl",
+      "source": {
+        "source": "local",
+        "path": "./plugins/godot-repl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
